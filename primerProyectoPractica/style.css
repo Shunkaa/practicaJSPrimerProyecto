@@ -1,0 +1,23 @@
+section{
+    background-color: blueviolet;
+    align-items: center;
+    width: 800px;
+    height: 300px;
+    margin: 0 auto;
+}
+
+#operacionNumerica{
+    display: grid;
+    grid-template-columns: repeat(4, 80px);
+    justify-content: center;
+    align-items: center;
+}
+
+#btnFunciones{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#btnFunciones button{
+    width: 75px;
+}
