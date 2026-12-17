@@ -1,14 +1,30 @@
 section{
     background-color: blueviolet;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
     align-items: center;
     width: 800px;
     height: 300px;
     margin: 0 auto;
 }
+.numeros button{
+    background-color: rgb(109, 177, 255);
+    color: rgb(255, 255, 255);
+    font-size: large;
+    height: 60px;
+    border-radius: 180px;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.25s ease, transform 0.25s ease;
+}
 
+section button:hover{
+    background-color: blueviolet;
+}
 #operacionNumerica{
     display: grid;
-    grid-template-columns: repeat(4, 80px);
+    grid-template-columns: repeat(4, 60px);
     justify-content: center;
     align-items: center;
 }
@@ -20,4 +36,11 @@ section{
 }
 #btnFunciones button{
     width: 75px;
+}
+h2{
+    background-color: blueviolet;
+    display: flex;
+    justify-content: center;
+    font-style: italic;
+    color: aliceblue;
 }
